@@ -1,0 +1,2 @@
+# 启动celery
+ celery -A oa_backend worker -l info -P gevent

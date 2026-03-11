@@ -1,0 +1,94 @@
+2026-02-06 04:21:53,069 - celery.worker.consumer.connection - INFO - Connected to redis://127.0.0.1:6379/1
+2026-02-06 04:21:53,081 - celery.worker.consumer.mingle - INFO - mingle: searching for neighbors
+2026-02-06 04:21:54,140 - celery.worker.consumer.mingle - INFO - mingle: all alone
+2026-02-06 04:21:54,157 - celery.worker.pidbox - INFO - pidbox: Connected to redis://127.0.0.1:6379/1.
+2026-02-06 04:21:54,175 - celery.apps.worker - INFO - celery@LAPTOP-U43O3LRF ready.
+2026-02-06 04:21:54,181 - celery.worker.strategy - INFO - Task oa_backend.celery.debug_task[039b3d7f-2d7c-4ffc-98bf-c64f4c435b39] received
+2026-02-06 04:21:54,181 - celery.redirected - WARNING - xxxxxxxxxxxxxxxxxxxxxxxxxxx
+2026-02-06 04:21:54,191 - celery.app.trace - INFO - Task oa_backend.celery.debug_task[039b3d7f-2d7c-4ffc-98bf-c64f4c435b39] succeeded in 0.0s: None
+2026-02-06 04:22:26,563 - celery.worker.strategy - INFO - Task oa_backend.celery.debug_task[445cbce4-093e-4666-87f6-f85fa24d6f7e] received
+2026-02-06 04:22:26,564 - celery.redirected - WARNING - xxxxxxxxxxxxxxxxxxxxxxxxxxx
+2026-02-06 04:22:26,576 - celery.app.trace - INFO - Task oa_backend.celery.debug_task[445cbce4-093e-4666-87f6-f85fa24d6f7e] succeeded in 0.01600000000325963s: None
+2026-02-06 04:24:21,012 - celery.worker.strategy - INFO - Task oa_backend.celery.debug_task[98d89516-53a5-4048-8b09-b5b3e22d144c] received
+2026-02-06 04:24:21,013 - celery.redirected - WARNING - xxxxxxxxxxxxxxxxxxxxxxxxxxx
+2026-02-06 04:24:21,031 - celery.app.trace - INFO - Task oa_backend.celery.debug_task[98d89516-53a5-4048-8b09-b5b3e22d144c] succeeded in 0.01600000000325963s: None
+2026-02-06 04:24:41,763 - celery.worker.consumer.connection - INFO - Connected to redis://127.0.0.1:6379/1
+2026-02-06 04:24:41,771 - celery.worker.consumer.mingle - INFO - mingle: searching for neighbors
+2026-02-06 04:24:43,800 - celery.worker.consumer.mingle - INFO - mingle: all alone
+2026-02-06 04:24:43,834 - celery.apps.worker - INFO - celery@LAPTOP-U43O3LRF ready.
+2026-02-06 04:24:43,835 - celery.worker.pidbox - INFO - pidbox: Connected to redis://127.0.0.1:6379/1.
+2026-02-06 04:24:49,844 - celery.worker.strategy - INFO - Task oa_backend.celery.debug_task[74258c86-10c6-4629-8c31-0eb43b8ac847] received
+2026-02-06 04:24:49,845 - celery.redirected - WARNING - xxxxxxxxxxxxxx异步任务执行成功xxxxxxxxxxxx
+2026-02-06 04:24:49,859 - celery.app.trace - INFO - Task oa_backend.celery.debug_task[74258c86-10c6-4629-8c31-0eb43b8ac847] succeeded in 0.01600000000325963s: None
+2026-02-06 04:36:58,965 - celery.redirected - WARNING - WARNING: gevent: Unhandled error with no watcher
+2026-02-06 04:36:58,967 - celery.redirected - WARNING - Traceback (most recent call last):
+2026-02-06 04:36:58,968 - celery.redirected - WARNING -   File "D:\Projects\Django5\OASys\oa_backend\.venv\Lib\site-packages\gevent\libuv\loop.py", line 39, in python_queue_callback
+    def python_queue_callback(self, watcher_ptr, revents):
+    
+2026-02-06 04:36:58,968 - celery.redirected - WARNING -   File "D:\Projects\Django5\OASys\oa_backend\.venv\Lib\site-packages\celery\apps\worker.py", line 300, in _handle_request
+    callback(worker)
+2026-02-06 04:36:58,968 - celery.redirected - WARNING -   File "D:\Projects\Django5\OASys\oa_backend\.venv\Lib\site-packages\celery\apps\worker.py", line 329, in on_hard_shutdown
+    raise WorkerTerminate(EX_FAILURE)
+2026-02-06 04:36:58,968 - celery.redirected - WARNING - celery.exceptions.WorkerTerminate: 1
+2026-02-06 04:37:02,663 - celery.worker.consumer.connection - INFO - Connected to redis://127.0.0.1:6379/1
+2026-02-06 04:37:02,672 - celery.worker.consumer.mingle - INFO - mingle: searching for neighbors
+2026-02-06 04:37:03,718 - celery.worker.consumer.mingle - INFO - mingle: all alone
+2026-02-06 04:37:03,786 - celery.apps.worker - INFO - celery@LAPTOP-U43O3LRF ready.
+2026-02-06 04:37:03,787 - celery.worker.pidbox - INFO - pidbox: Connected to redis://127.0.0.1:6379/1.
+2026-02-06 04:45:34,843 - celery.worker.strategy - INFO - Task send_mail_task[c997ce09-545e-47e3-8eca-778a4a595ce0] received
+2026-02-06 04:45:37,503 - celery.app.trace - INFO - Task send_mail_task[c997ce09-545e-47e3-8eca-778a4a595ce0] succeeded in 2.655999999959022s: None
+2026-02-06 05:54:19,683 - celery.worker.strategy - INFO - Task send_mail_task[0ebbf994-489a-4a1e-81a7-421c37b5d603] received
+2026-02-06 05:54:21,179 - celery.app.trace - INFO - Task send_mail_task[0ebbf994-489a-4a1e-81a7-421c37b5d603] succeeded in 1.4689999999827705s: None
+2026-02-06 08:58:49,984 - celery.worker.strategy - INFO - Task send_mail_task[b551c35f-5cc8-4c13-86e7-47ecc5a0af19] received
+2026-02-06 08:58:51,295 - celery.app.trace - INFO - Task send_mail_task[b551c35f-5cc8-4c13-86e7-47ecc5a0af19] succeeded in 1.2810000000172295s: None
+2026-02-06 09:01:06,335 - celery.worker.strategy - INFO - Task send_mail_task[d0874d64-91e1-4353-9544-80cad33b4fce] received
+2026-02-06 09:01:07,619 - celery.app.trace - INFO - Task send_mail_task[d0874d64-91e1-4353-9544-80cad33b4fce] succeeded in 1.2809999999590218s: None
+2026-02-06 09:03:42,806 - celery.worker.strategy - INFO - Task send_mail_task[d0878b49-709a-4cef-89cf-a347ddc66869] received
+2026-02-06 09:03:44,792 - celery.app.trace - INFO - Task send_mail_task[d0878b49-709a-4cef-89cf-a347ddc66869] succeeded in 1.9839999999967404s: None
+2026-02-06 09:05:47,333 - celery.worker.strategy - INFO - Task send_mail_task[30bb2a0d-85cd-4940-93c2-2608fc64bfe9] received
+2026-02-06 09:05:48,399 - celery.app.trace - INFO - Task send_mail_task[30bb2a0d-85cd-4940-93c2-2608fc64bfe9] succeeded in 1.062999999965541s: None
+2026-03-11 18:38:03,712 - celery.worker.consumer.consumer - ERROR - consumer: Cannot connect to redis://127.0.0.1:6379/1: Error 10061 connecting to 127.0.0.1:6379. [WinError 10061] 由于目标计算机积极拒绝，无法连接。..
+Trying again in 2.00 seconds... (1/100)
+
+2026-03-11 18:38:07,741 - celery.worker.consumer.consumer - ERROR - consumer: Cannot connect to redis://127.0.0.1:6379/1: Error 10061 connecting to 127.0.0.1:6379. [WinError 10061] 由于目标计算机积极拒绝，无法连接。..
+Trying again in 4.00 seconds... (2/100)
+
+2026-03-11 18:38:13,748 - celery.worker.consumer.consumer - ERROR - consumer: Cannot connect to redis://127.0.0.1:6379/1: Error 10061 connecting to 127.0.0.1:6379. [WinError 10061] 由于目标计算机积极拒绝，无法连接。..
+Trying again in 6.00 seconds... (3/100)
+
+2026-03-11 18:38:21,754 - celery.worker.consumer.consumer - ERROR - consumer: Cannot connect to redis://127.0.0.1:6379/1: Error 10061 connecting to 127.0.0.1:6379. [WinError 10061] 由于目标计算机积极拒绝，无法连接。..
+Trying again in 8.00 seconds... (4/100)
+
+2026-03-11 18:38:31,771 - celery.worker.consumer.consumer - ERROR - consumer: Cannot connect to redis://127.0.0.1:6379/1: Error 10061 connecting to 127.0.0.1:6379. [WinError 10061] 由于目标计算机积极拒绝，无法连接。..
+Trying again in 10.00 seconds... (5/100)
+
+2026-03-11 18:38:43,779 - celery.worker.consumer.consumer - ERROR - consumer: Cannot connect to redis://127.0.0.1:6379/1: Error 10061 connecting to 127.0.0.1:6379. [WinError 10061] 由于目标计算机积极拒绝，无法连接。..
+Trying again in 12.00 seconds... (6/100)
+
+2026-03-11 18:57:40,469 - celery.worker.consumer.consumer - ERROR - consumer: Cannot connect to redis://127.0.0.1:6379/1: Error 10061 connecting to 127.0.0.1:6379. [WinError 10061] 由于目标计算机积极拒绝，无法连接。..
+Trying again in 2.00 seconds... (1/100)
+
+2026-03-11 18:57:44,473 - celery.worker.consumer.consumer - ERROR - consumer: Cannot connect to redis://127.0.0.1:6379/1: Error 10061 connecting to 127.0.0.1:6379. [WinError 10061] 由于目标计算机积极拒绝，无法连接。..
+Trying again in 4.00 seconds... (2/100)
+
+2026-03-11 18:57:50,484 - celery.worker.consumer.consumer - ERROR - consumer: Cannot connect to redis://127.0.0.1:6379/1: Error 10061 connecting to 127.0.0.1:6379. [WinError 10061] 由于目标计算机积极拒绝，无法连接。..
+Trying again in 6.00 seconds... (3/100)
+
+2026-03-11 18:57:58,490 - celery.worker.consumer.consumer - ERROR - consumer: Cannot connect to redis://127.0.0.1:6379/1: Error 10061 connecting to 127.0.0.1:6379. [WinError 10061] 由于目标计算机积极拒绝，无法连接。..
+Trying again in 8.00 seconds... (4/100)
+
+2026-03-11 18:58:08,499 - celery.worker.consumer.consumer - ERROR - consumer: Cannot connect to redis://127.0.0.1:6379/1: Error 10061 connecting to 127.0.0.1:6379. [WinError 10061] 由于目标计算机积极拒绝，无法连接。..
+Trying again in 10.00 seconds... (5/100)
+
+2026-03-11 18:58:20,013 - celery.worker.consumer.connection - INFO - Connected to redis://127.0.0.1:6379/1
+2026-03-11 18:58:20,021 - celery.worker.consumer.mingle - INFO - mingle: searching for neighbors
+2026-03-11 18:58:21,065 - celery.worker.consumer.mingle - INFO - mingle: all alone
+2026-03-11 18:58:21,081 - celery.worker.pidbox - INFO - pidbox: Connected to redis://127.0.0.1:6379/1.
+2026-03-11 18:58:21,098 - celery.apps.worker - INFO - celery@LAPTOP-U43O3LRF ready.
+2026-03-11 19:00:25,631 - celery.worker.consumer.connection - INFO - Connected to redis://127.0.0.1:6379/1
+2026-03-11 19:00:25,649 - celery.worker.consumer.mingle - INFO - mingle: searching for neighbors
+2026-03-11 19:00:26,689 - celery.worker.consumer.mingle - INFO - mingle: all alone
+2026-03-11 19:00:26,701 - celery.worker.pidbox - INFO - pidbox: Connected to redis://127.0.0.1:6379/1.
+2026-03-11 19:00:26,714 - celery.apps.worker - INFO - celery@LAPTOP-U43O3LRF ready.
+2026-03-11 19:02:46,895 - celery.worker.strategy - INFO - Task send_mail_task[6dfaa6a8-0357-4711-9ff9-3483560e8a71] received
+2026-03-11 19:02:49,627 - celery.app.trace - INFO - Task send_mail_task[6dfaa6a8-0357-4711-9ff9-3483560e8a71] succeeded in 2.7339999999967404s: None
